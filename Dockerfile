@@ -1,4 +1,4 @@
-FROM docker.io/searxng/searxng:2026.12.1-21ec6283b
+FROM docker.io/searxng/searxng:2026.12.3-44427d4a8
 
 # Use the environment variables that Railway injects at build time (non-sensitive ones)
 ARG SEARXNG_BASE_URL
